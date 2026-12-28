@@ -92,8 +92,8 @@ ou supprimer l'identifiant publicitaire dans les réglages de votre appareil.
   note est envoyée à la boutique, pas au jeu.
 - **Boutiques :** Google et Apple nous donnent des statistiques globales, comme le nombre
   d'installations et de plantages, selon leurs propres règles de confidentialité.
-- **Version web :** elle est hébergée par itch.io, qui a sa propre
-  [politique de confidentialité](https://itch.io/docs/legal/privacy-policy) (en anglais).
+- **Version web :** le site sur lequel vous jouez a sa propre politique de confidentialité. Le jeu peut
+  lui indiquer quand vous commencez et arrêtez de jouer.
 
 Nous ne vendons pas vos données.
 

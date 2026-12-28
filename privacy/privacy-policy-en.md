@@ -84,8 +84,8 @@ device's settings.
   to the store, not to the game.
 - **Stores:** Google and Apple give us overall statistics, such as the number of installs and crashes,
   under their own privacy policies.
-- **Web version:** it is hosted by itch.io, which has its own
-  [privacy policy](https://itch.io/docs/legal/privacy-policy).
+- **Web version:** the website where you play has its own privacy policy. The game may tell it when you
+  start and stop playing.
 
 We do not sell your data.
 
