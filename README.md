@@ -1,6 +1,8 @@
 # Wordivore
 
-Word lists and licences of the word puzzle game Wordivore.
+**[Privacy policy](privacy/privacy-policy-en.md)** · **[Politique de confidentialité](privacy/privacy-policy-fr.md)**
+
+Privacy policy, word lists and licences of the word puzzle game Wordivore.
 The game's source code is not public.
 
 - [Third-party notices](licences/THIRD_PARTY_NOTICES.txt): the word lists, and software
