@@ -11,7 +11,7 @@ Cette politique concerne le jeu Wordivore sur Android, sur iPhone et iPad, et da
 - Votre progression est enregistrée sur votre appareil. Nous n'en recevons pas de copie.
 - Nous recevons des statistiques sur la façon dont le jeu est joué, par exemple les niveaux gagnés ou
   perdus, sans nom ni identifiant publicitaire.
-- Les versions mobiles peuvent afficher des publicités de Google AdMob, qui collecte ses propres
+- Le jeu peut afficher des publicités de Google AdMob, qui collecte ses propres
   données. Là où la loi l'exige, votre accord est demandé avant.
 
 ## 1. Qui est responsable
@@ -60,10 +60,9 @@ serveurs situés dans l'Union européenne.
 **Durée de conservation :** jusqu'à 5 ans.
 **Base légale (RGPD) :** notre intérêt légitime à corriger et améliorer le jeu.
 
-## 4. Publicités (Google AdMob, Android et iOS uniquement)
+## 4. Publicités (Google AdMob)
 
-Certaines actions, comme rejouer un défi du jour ou obtenir un objet en plus, peuvent afficher une
-publicité de Google AdMob. La version web n'a pas de publicité.
+Le jeu peut afficher des publicités de Google AdMob.
 
 Selon Google, son logiciel publicitaire collecte et partage automatiquement :
 

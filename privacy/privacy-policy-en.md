@@ -10,7 +10,7 @@ This policy covers the game Wordivore on Android, on iPhone and iPad, and in a w
 - Your progress is saved on your device. We don't receive a copy of it.
 - We receive statistics about how the game is played, such as which levels are won or lost, with no
   name or advertising ID.
-- The mobile versions can show ads from Google AdMob, which collects its own data. Where the law
+- The game can show ads from Google AdMob, which collects its own data. Where the law
   requires it, you are asked first.
 
 ## 1. Who is responsible
@@ -55,10 +55,9 @@ the European Union.
 **How long:** up to 5 years.
 **Legal basis (GDPR):** our legitimate interest in fixing and improving the game.
 
-## 4. Ads (Google AdMob, Android and iOS only)
+## 4. Ads (Google AdMob)
 
-Some actions, such as replaying a daily challenge or getting an extra item, can show an ad from Google
-AdMob. The web version has no ads.
+The game can show ads from Google AdMob.
 
 According to Google, its advertising software automatically collects and shares:
 
