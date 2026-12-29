@@ -88,7 +88,7 @@ ou supprimer l'identifiant publicitaire dans les réglages de votre appareil.
 - **Boutiques :** Google et Apple nous donnent des statistiques globales, comme le nombre
   d'installations et de plantages, selon leurs propres règles de confidentialité.
 - **Version web :** le site sur lequel vous jouez a sa propre politique de confidentialité. Le jeu peut
-  lui indiquer quand vous commencez et arrêtez de jouer.
+  lui transmettre des informations sur votre partie, comme votre progression.
 
 Nous ne vendons pas vos données.
 
