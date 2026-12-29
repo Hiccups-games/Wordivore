@@ -8,7 +8,8 @@ Cette politique concerne le jeu Wordivore sur Android, sur iPhone et iPad, et da
 
 - Il n'y a pas de compte. Le jeu ne demande jamais votre nom, votre adresse e-mail, vos contacts ni
   votre position précise.
-- Votre progression est enregistrée sur votre appareil. Nous n'en recevons pas de copie.
+- Votre progression est enregistrée sur votre appareil et, sur un site de jeux où vous êtes connecté,
+  éventuellement dans votre compte sur ce site. Nous n'en recevons pas de copie.
 - Nous recevons des statistiques sur la façon dont le jeu est joué, par exemple les niveaux gagnés ou
   perdus, sans nom ni identifiant publicitaire.
 - Le jeu peut afficher des publicités de Google AdMob, qui collecte ses propres
@@ -26,6 +27,10 @@ défis du jour et réglages, ainsi que la date de votre premier lancement et le 
 niveau, sont enregistrés par le jeu sur votre appareil. Ils disparaissent si vous désinstallez
 l'application ou effacez ses données dans les réglages de l'appareil. Dans un navigateur, ils
 disparaissent si vous effacez les données du site.
+
+Sur un site de jeux où vous êtes connecté, ce site peut aussi conserver votre progression et vos réglages
+dans votre compte, pour que vous les retrouviez sur un autre appareil. Effacer les données de votre
+navigateur ne supprime pas cette copie.
 
 ## 3. Statistiques de jeu (Aptabase)
 

@@ -7,7 +7,8 @@ This policy covers the game Wordivore on Android, on iPhone and iPad, and in a w
 **In short**
 
 - There is no account. The game never asks for your name, email address, contacts or precise location.
-- Your progress is saved on your device. We don't receive a copy of it.
+- Your progress is saved on your device and, on a game website where you are logged in, possibly in your
+  account there. We don't receive a copy of it.
 - We receive statistics about how the game is played, such as which levels are won or lost, with no
   name or advertising ID.
 - The game can show ads from Google AdMob, which collects its own data. Where the law
@@ -24,6 +25,10 @@ Your progress, scores, stars, records (such as your longest word), items, daily 
 settings, the date of your first launch and the number of attempts per level are saved by the game on
 your device. Uninstalling the app, or clearing its data in your device's settings, removes them. In a
 browser, clearing the site's data removes them.
+
+On a game website where you are logged in, that website may also keep your progress and settings in your
+account there, so that you can find them on another device. Clearing your browser's data doesn't remove
+that copy.
 
 ## 3. Game statistics (Aptabase)
 
