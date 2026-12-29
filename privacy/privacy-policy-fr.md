@@ -32,22 +32,12 @@ disparaissent si vous effacez les données du site.
 Nous utilisons Aptabase pour voir où les joueurs restent bloqués, quelles fonctions sont utilisées et
 si les joueurs reviennent.
 
-**Quand :** une fois par jour à l'ouverture du jeu, puis quand vous terminez ou quittez un niveau ou un
-défi du jour.
+**Quand :** pendant que vous utilisez le jeu.
 
 **Ce qui est envoyé :**
 
-- le niveau ou le défi du jour, le résultat, le score, les étoiles, les coups restants, les objets
-  utilisés et restants, et le nombre d'essais ;
-- le nombre de jours depuis votre premier lancement, votre niveau le plus élevé et votre série de défis
-  du jour ;
-- la langue de l'interface, la langue des mots et si le son est activé ;
-- le modèle de votre appareil, son système et la version de celui-ci, la langue et la région réglées
-  sur l'appareil, et la version du jeu ;
-- l'heure de l'événement et un numéro de session aléatoire, qui n'est pas conservé d'un lancement à
-  l'autre.
-
-Les mots que vous jouez ne sont pas envoyés.
+- votre façon de jouer et d'utiliser le jeu, et vos réglages du jeu ;
+- des informations techniques sur votre appareil, le jeu et la session en cours.
 
 **Votre adresse IP :** comme pour toute connexion à internet, l'adresse IP de votre appareil parvient au
 serveur d'Aptabase. Selon Aptabase, elle est utilisée en mémoire pour déterminer votre pays et votre

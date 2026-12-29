@@ -29,20 +29,12 @@ browser, clearing the site's data removes them.
 
 We use Aptabase to see where players get stuck, which features are used and whether people come back.
 
-**When it is sent:** once a day when you open the game, and when you finish or leave a level or a
-daily challenge.
+**When it is sent:** while you use the game.
 
 **What is sent:**
 
-- the level or daily challenge, the result, score, stars, moves left, items used and left, and the
-  number of attempts;
-- the number of days since your first launch, your highest level and your daily streak;
-- the interface language, the word language and whether sound is on;
-- your device model, operating system and its version, the language and region set on your device, and
-  the version of the game;
-- the time of the event and a random session number that is not kept from one launch to the next.
-
-The words you play are not sent.
+- how you play and use the game, and your game settings;
+- technical information about your device, the game and the current session.
 
 **Your IP address:** your device's IP address reaches Aptabase's server, as with any internet
 connection. According to Aptabase, it is used in memory to work out your country and region and to
