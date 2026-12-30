@@ -53,8 +53,9 @@ https://github.com/Hiccups-games/Wordivore
   Components built into the Godot Engine 4.7.2: see GODOT_COPYRIGHT.txt, next to
   this file (the engine's own notice file, unchanged).
 
-  AndroidX libraries (Android version only): Copyright The Android Open Source
-  Project. Licence: Apache License 2.0.
+  Libraries in the Android version (AndroidX, Kotlin, Guava, Google's ads and
+  review libraries, and others): see ANDROID_LIBRARY_NOTICES.txt, next to this
+  file (the libraries' own notices, unchanged).
 
 
 3. FONTS
